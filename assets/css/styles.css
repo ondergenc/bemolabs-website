@@ -641,7 +641,8 @@ html[lang="tr"] [data-lang="tr"] { display: revert; }
         justify-content: center;
         flex-wrap: nowrap;
     }
-    .mb-shot { width: clamp(180px, 18vw, 220px); }
+    /* five shots share the row; shrink instead of spilling past the container */
+    .mb-shot { flex: 0 1 220px; min-width: 0; }
 }
 
 /* ---- feature list (cozy variant) ---- */
