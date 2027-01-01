@@ -36,37 +36,39 @@
     <main class="container">
         <article class="legal" data-lang="en">
             <h1>Privacy Policy</h1>
-            <p class="updated">Last updated: 28 June 2026</p>
+            <p class="updated">Last updated: 1 January 2027</p>
 
             <p>This policy describes how <strong>Mellow Blocks</strong>, made by <strong>Bemo Labs</strong>, handles the data it touches. It covers every Mellow Blocks build that ships through the Apple App Store and the Google Play Store — iPhone, iPad, and Android phones &amp; tablets — and also the bemolabs.com website where this policy lives.</p>
 
-            <p>The short version: we don't run our own servers, we don't collect a personal account from you, and the only third parties involved are Apple's own services (on iOS), Google's own services (on Android), Google AdMob (for interstitial and rewarded video ads), RevenueCat (only for handling in-app purchases), Firebase services (Analytics, Crashlytics, Remote Config, anonymous Authentication, and App Check), and Google Analytics (only on the bemolabs.com website, never inside the app).</p>
+            <p>The short version: we don't run our own servers, we don't collect a personal account from you, and the only third parties involved are Apple's own services (on iOS), Google's own services (on Android), Google AdMob (for interstitial and rewarded video ads), RevenueCat (only for handling in-app purchases), Firebase services (Analytics, Crashlytics, Remote Config, anonymous Authentication, and App Check), and Google Analytics, Google Fonts, and YouTube (only on the bemolabs.com website, never inside the app).</p>
 
             <h2>1. Who we are</h2>
-            <p>Bemo Labs is an independent mobile studio based in Istanbul, Turkey. You can reach us at <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>.</p>
+            <p>Bemo Labs is an independent mobile studio based in Istanbul, Turkey. Bemo Labs is a brand name used by Önder Genç, who is the data controller for the data described in this policy. You can reach us at <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>.</p>
 
             <h2>2. Data Mellow Blocks stores on your device</h2>
             <p>Mellow Blocks keeps the following information on the device itself, using Unity's standard PlayerPrefs storage:</p>
             <ul>
                 <li>Your best score and game statistics (highest score, total blocks placed, total line clears)</li>
-                <li>Daily play streak and daily tournament progress</li>
-                <li>Preference choices (selected theme, language, SFX volume, haptic toggle, gravity mode)</li>
+                <li>Adventure progress (levels reached, stars, attempts) and unfinished games you can resume</li>
+                <li>Daily play streak, daily tournament progress, and daily puzzle results</li>
+                <li>Preference choices (selected theme, color palette, language, music and SFX settings, haptic toggle, reduced motion, notifications, gravity mode)</li>
                 <li>Whether you completed onboarding</li>
                 <li>In-app purchase status (Remove Ads — whether you've bought it)</li>
             </ul>
             <p>None of this is sent to Bemo Labs. We do not operate a backend that would receive it. Mellow Blocks does not currently sync data across devices.</p>
 
             <h2>3. Game Center (iOS) and Play Games Services (Android)</h2>
-            <p>When the social features are enabled in a future release, Mellow Blocks will submit the following to <strong>Apple Game Center</strong> (on iOS) and <strong>Google Play Games Services</strong> (on Android):</p>
+            <p>Mellow Blocks has a leaderboard and achievements, provided by <strong>Apple Game Center</strong> (on iOS) and <strong>Google Play Games Services</strong> (on Android). When the app starts, it tries to sign you in to that service automatically. If you are signed in, it submits:</p>
             <ul>
-                <li>Best scores for global leaderboards</li>
-                <li>Daily and weekly leaderboard entries</li>
-                <li>Achievement progress (block placement milestones, line clear counts, streak milestones)</li>
+                <li>Your best score, for the leaderboard</li>
+                <li>Your achievements (for example worlds completed, score milestones, combos, and streaks)</li>
             </ul>
+            <p>If you are not signed in, nothing is submitted and the game works the same way.</p>
             <p>Game Center and Play Games Services associate this data with your Game Center / Play Games identity, which is governed by Apple's and Google's privacy policies respectively. We never see your underlying Apple ID or Google account — only the alias you chose.</p>
 
             <h2>4. Notifications</h2>
-            <p>Mellow Blocks does not currently send any notifications and does not collect data for that purpose. If optional notifications (for example, local streak or daily-tournament reminders) are added in a future release, this policy will be updated to describe exactly what is scheduled, what stays on the device, and what — if anything — would be sent off-device.</p>
+            <p>If you allow notifications, Mellow Blocks may occasionally send you a reminder — for example about your streak, the daily puzzle, or your Adventure progress. These are local notifications: the app schedules them on your device, and we don't send them from a server.</p>
+            <p>To see whether reminders are useful, the app records through Firebase Analytics whether permission was given, when a reminder is scheduled, and when the game is opened from one. You can turn reminders off at any time in the game's Settings screen or in your device settings.</p>
 
             <h2>5. Advertising (Google AdMob)</h2>
             <p>Mellow Blocks shows ads through <strong>Google AdMob</strong> (the Google Mobile Ads SDK). Two ad formats are used:</p>
@@ -102,7 +104,7 @@
             <p>If you're in the European Economic Area, the United Kingdom, or Switzerland, the app shows Google's Consent Management Platform (UMP) before any ad is requested. You can accept personalized ads, accept only non-personalized ads, or refuse advertising-related cookies. Your choice is stored on your device and respected on every ad request.</p>
 
             <h2>6. In-app purchases (RevenueCat)</h2>
-            <p>Mellow Blocks offers a one-time non-consumable purchase: <strong>Remove Ads</strong> ($3.99). Purchases are handled by <strong>RevenueCat</strong>, which validates receipts with Apple App Store and Google Play Store on our behalf.</p>
+            <p>Mellow Blocks offers a one-time non-consumable purchase: <strong>Remove Ads</strong>. The store shows the current price. Purchases are handled by <strong>RevenueCat</strong>, which validates receipts with Apple App Store and Google Play Store on our behalf.</p>
             <p>RevenueCat receives:</p>
             <ul>
                 <li>An anonymous user ID — the same Firebase-generated anonymous UID the app uses for Firebase Authentication (see "Firebase services" below). We don't collect any account from you.</li>
@@ -117,11 +119,11 @@
                 <li><strong>Firebase Analytics</strong> — measures in-game gameplay events in aggregate (game start, game end, score achieved, theme switched, language picked, in-app purchase, ad shown). Also collects device model, OS version, app version, language, country (derived from IP), and an anonymous instance ID that resets if you reinstall the app. We use this only to make the game better. You can opt out by enabling iOS Limit Ad Tracking / Android Opt-out of Personalized Ads in your device settings.</li>
                 <li><strong>Firebase Crashlytics</strong> — crash reporting. When the app crashes, Crashlytics sends the device model, OS version, app version, and the crash stack trace so we can fix the bug. No personal identifiers are attached.</li>
                 <li><strong>Firebase Remote Config</strong> — fetches game-side configuration values (such as feature flags and tuning constants) from Google's servers. It does not collect personal data.</li>
-                <li><strong>Firebase Authentication (anonymous)</strong> — on first launch the app performs a silent (no-UI) anonymous sign-in, which creates a persistent <em>anonymous</em> user ID (UID) generated by Firebase. This UID is not your name or email — it's a Firebase-issued identifier — but it is sent to Firebase, and it's the same identifier we pass to RevenueCat (see "In-app purchases" above) so that purchases can be associated with this app install.</li>
+                <li><strong>Firebase Authentication (anonymous)</strong> — on first launch the app performs a silent (no-UI) anonymous sign-in, which creates a persistent <em>anonymous</em> user ID (UID) generated by Firebase. This UID is not your name or email — it's a Firebase-issued identifier — but it is sent to Firebase, and it's the same identifier we pass to RevenueCat (see "In-app purchases" above) so that purchases can be associated with this app install. We also set it as the user ID in Firebase Analytics, so gameplay events are linked to this anonymous ID.</li>
                 <li><strong>Firebase App Check</strong> — device attestation to protect Firebase resources from spoofed / bot traffic. App Check sends an attestation token to Google so the backend can confirm the request came from a genuine instance of Mellow Blocks running on a genuine device. No personal data is collected.</li>
             </ul>
 
-            <h2>8. Website analytics (bemolabs.com only)</h2>
+            <h2>8. Website analytics, fonts, and videos (bemolabs.com only)</h2>
             <p>The <strong>bemolabs.com</strong> website uses <strong>Google Analytics 4</strong> (Measurement ID <code>G-GF07MJT8CV</code>) to understand which pages get visited and how visitors move through the site. Google Analytics is <em>only</em> loaded on the website — the Mellow Blocks app itself does not contain Google Analytics.</p>
             <p>Google Analytics drops a few first-party cookies (<code>_ga</code>, <code>_ga_*</code>) that hold a randomized client ID. It collects:</p>
             <ul>
@@ -132,9 +134,10 @@
             </ul>
             <p>We never see your IP or any data that identifies you personally. Data retention is set to 14 months, after which Google deletes the event-level data. The collection is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
             <p>To opt out site-wide, install Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics Opt-out Browser Add-on</a>, or block the <code>_ga</code> cookie in your browser settings.</p>
+            <p>The website also loads its fonts from <strong>Google Fonts</strong>, so your browser sends Google your IP address and basic browser details when it requests them. Gameplay videos on the site are <strong>YouTube</strong> embeds. They load only when you press play; YouTube then receives your IP address and may set its own cookies. Both are governed by Google's Privacy Policy.</p>
 
             <h2>9. Children</h2>
-            <p>Mellow Blocks is rated for general audiences (4+ on the App Store, Everyone on Google Play). We do not knowingly target children under 13 and do not collect any data from them. If you believe a child has provided personal information, please contact us and we'll delete it.</p>
+            <p>Mellow Blocks is rated for general audiences (4+ on the App Store, Everyone on Google Play). We do not knowingly target children under 13. The game doesn't ask for anyone's age, name, or email. The services described in sections 5–7 work the same way for every player, so they may process the data listed there whoever is playing. If you believe a child has provided personal information, please contact us and we'll delete it.</p>
 
             <h2>10. Your rights</h2>
             <p>You can do all of the following at any time:</p>
@@ -144,7 +147,8 @@
                 <li><strong>Revise consent</strong>: tap any future "Watch ad" flow to re-trigger the GDPR consent form, or reset the app via your device's app settings.</li>
                 <li><strong>Restore purchases</strong>: Mellow Blocks Settings → Restore Purchases.</li>
                 <li><strong>Opt out of website analytics</strong>: install Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics Opt-out Browser Add-on</a>, or block <code>_ga</code> cookies in your browser.</li>
-                <li><strong>Delete all data</strong>: uninstall Mellow Blocks. Local data is removed by iOS / Android automatically.</li>
+                <li><strong>Delete local data</strong>: uninstall Mellow Blocks. Data stored on your device is removed by iOS / Android automatically.</li>
+                <li><strong>Delete data held by our service providers</strong>: uninstalling does not delete data already sent to Firebase, RevenueCat, or Google AdMob. To ask for its deletion, email <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>. This data is linked to an anonymous ID, not your name, so we may ask you for details that help us find it.</li>
                 <li><strong>Make a privacy request</strong>: email <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>. We respond within 30 days.</li>
             </ul>
 
@@ -152,7 +156,7 @@
             <p>We don't operate a backend, so there's no Bemo Labs database that could be breached. Data on your device is protected by iOS / Android sandboxing and disk encryption. Data sent to Google AdMob, RevenueCat, and Firebase is protected by their standard at-rest encryption and TLS in transit.</p>
 
             <h2>12. Changes to this policy</h2>
-            <p>If we materially change anything (e.g. add a new ad network, add a new third-party service), we'll update the "Last updated" date above and surface the change inside the app on next launch. Continued use of Mellow Blocks after a material change means you accept the revised policy.</p>
+            <p>If we materially change anything (e.g. add a new ad network, add a new third-party service), we'll update the "Last updated" date above and announce the change on this page. Continued use of Mellow Blocks after a material change means you accept the revised policy.</p>
 
             <h2>13. Contact</h2>
             <p>Questions, requests, or just hello: <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a></p>
@@ -160,37 +164,39 @@
 
         <article class="legal" data-lang="tr">
             <h1>Gizlilik Politikası</h1>
-            <p class="updated">Son güncelleme: 28 Haziran 2026</p>
+            <p class="updated">Son güncelleme: 1 Ocak 2027</p>
 
             <p>Bu politika, <strong>Bemo Labs</strong> tarafından geliştirilen <strong>Mellow Blocks</strong>'un dokunduğu verileri nasıl ele aldığını anlatır. Apple App Store ve Google Play Store üzerinden dağıtılan tüm Mellow Blocks sürümlerini — iPhone, iPad ve Android telefon &amp; tabletler — ve politikanın yayımlandığı bemolabs.com web sitesini kapsar.</p>
 
-            <p>Kısa özet: Kendi sunucularımızı çalıştırmıyoruz, senden kişisel bir hesap istemiyoruz ve işin içinde olan tek üçüncü taraflar Apple'ın kendi servisleri (iOS'ta), Google'ın kendi servisleri (Android'de), Google AdMob (geçiş ve ödüllü video reklamlar için), RevenueCat (yalnızca uygulama içi satın alımlar için), Firebase hizmetleri (Analytics, Crashlytics, Remote Config, anonim Authentication ve App Check) ve Google Analytics (yalnızca bemolabs.com web sitesinde, uygulamada asla).</p>
+            <p>Kısa özet: Kendi sunucularımızı çalıştırmıyoruz, senden kişisel bir hesap istemiyoruz ve işin içinde olan tek üçüncü taraflar Apple'ın kendi servisleri (iOS'ta), Google'ın kendi servisleri (Android'de), Google AdMob (geçiş ve ödüllü video reklamlar için), RevenueCat (yalnızca uygulama içi satın alımlar için), Firebase hizmetleri (Analytics, Crashlytics, Remote Config, anonim Authentication ve App Check) ve Google Analytics, Google Fonts ve YouTube (yalnızca bemolabs.com web sitesinde, uygulamada asla).</p>
 
             <h2>1. Biz kimiz</h2>
-            <p>Bemo Labs, İstanbul merkezli bağımsız bir mobil uygulama stüdyosudur. Bize <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a> üzerinden ulaşabilirsin.</p>
+            <p>Bemo Labs, İstanbul merkezli bağımsız bir mobil uygulama stüdyosudur. Bemo Labs, Önder Genç'in kullandığı marka adıdır; bu politikada anlatılan veriler için veri sorumlusu Önder Genç'tir. Bize <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a> üzerinden ulaşabilirsin.</p>
 
             <h2>2. Mellow Blocks'un cihazında sakladığı veriler</h2>
             <p>Mellow Blocks aşağıdaki bilgileri Unity'nin standart PlayerPrefs depolama API'si ile cihazın üzerinde tutar:</p>
             <ul>
                 <li>En iyi skorun ve oyun istatistiklerin (en yüksek skor, toplam yerleştirilen blok, toplam temizlenen satır)</li>
-                <li>Günlük oyun serisi ve günlük turnuva ilerlemesi</li>
-                <li>Tercih seçimleri (seçili tema, dil, SFX sesi, titreşim, yerçekimi modu)</li>
+                <li>Macera ilerlemen (ulaştığın bölümler, yıldızlar, denemeler) ve devam edebileceğin yarım kalmış oyunlar</li>
+                <li>Günlük oyun serisi, günlük turnuva ilerlemesi ve günlük bulmaca sonuçları</li>
+                <li>Tercih seçimleri (seçili tema, renk paleti, dil, müzik ve SFX ayarları, titreşim, azaltılmış hareket, bildirimler, yerçekimi modu)</li>
                 <li>Onboarding'in tamamlanıp tamamlanmadığı</li>
                 <li>Uygulama içi satın alım durumu (Reklamları Kaldır — satın alıp almadığın)</li>
             </ul>
             <p>Bunların hiçbiri Bemo Labs'a gönderilmez. Veriyi alacak bir backend işletmiyoruz. Mellow Blocks şu an cihazlar arası veri senkronizasyonu yapmaz.</p>
 
             <h2>3. Game Center (iOS) ve Play Games Services (Android)</h2>
-            <p>Sosyal özellikler gelecekteki bir sürümde aktif olduğunda, Mellow Blocks aşağıdaki verileri <strong>Apple Game Center</strong>'a (iOS'ta) ve <strong>Google Play Games Services</strong>'e (Android'de) gönderecek:</p>
+            <p>Mellow Blocks'ta <strong>Apple Game Center</strong> (iOS'ta) ve <strong>Google Play Games Services</strong> (Android'de) üzerinden sunulan bir liderlik tablosu ve başarımlar var. Uygulama açılırken bu servise otomatik olarak giriş yapmayı dener. Girişin yapılmışsa şunları gönderir:</p>
             <ul>
-                <li>Global liderlik tabloları için en iyi skorlar</li>
-                <li>Günlük ve haftalık liderlik tablosu girişleri</li>
-                <li>Başarım ilerlemesi (blok yerleştirme kilometre taşları, satır temizleme sayısı, seri kilometre taşları)</li>
+                <li>Liderlik tablosu için en iyi skorun</li>
+                <li>Başarımların (örneğin tamamlanan dünyalar, skor kilometre taşları, kombolar ve seriler)</li>
             </ul>
+            <p>Giriş yapmamışsan hiçbir şey gönderilmez ve oyun aynı şekilde çalışır.</p>
             <p>Game Center ve Play Games Services bu veriyi seçtiğin Game Center / Play Games kimliğine bağlar; bu süreci Apple'ın ve Google'ın gizlilik politikaları yönetir. Apple ID veya Google hesabını hiçbir zaman görmeyiz — sadece seçtiğin takma adı.</p>
 
             <h2>4. Bildirimler</h2>
-            <p>Mellow Blocks şu anda bildirim göndermez ve bu amaçla veri toplamaz. Gelecekteki bir sürümde isteğe bağlı bildirimler (örneğin yerel seri veya günlük turnuva hatırlatıcıları) eklenirse, tam olarak neyin planlandığını, neyin cihazda kaldığını ve varsa cihaz dışına nelerin gönderileceğini açıklamak için bu politika güncellenecektir.</p>
+            <p>Bildirimlere izin verirsen Mellow Blocks sana ara sıra hatırlatma gönderebilir — örneğin serin, günlük bulmaca veya Macera ilerlemen hakkında. Bunlar yerel bildirimlerdir: uygulama onları cihazında planlar, biz bir sunucudan göndermeyiz.</p>
+            <p>Hatırlatmaların işe yarayıp yaramadığını görmek için uygulama, izin verilip verilmediğini, bir hatırlatmanın ne zaman planlandığını ve oyunun ne zaman bir hatırlatmadan açıldığını Firebase Analytics ile kaydeder. Hatırlatmaları istediğin zaman oyunun Ayarlar ekranından veya cihazının ayarlarından kapatabilirsin.</p>
 
             <h2>5. Reklamlar (Google AdMob)</h2>
             <p>Mellow Blocks reklamları <strong>Google AdMob</strong> (Google Mobile Ads SDK) üzerinden gösterir. İki reklam formatı kullanılır:</p>
@@ -226,7 +232,7 @@
             <p>Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deysen, herhangi bir reklam istenmeden önce uygulama Google'ın Onay Yönetim Platformu'nu (UMP) gösterir. Kişiselleştirilmiş reklamları kabul edebilir, yalnızca kişiselleştirilmemiş reklamları kabul edebilir veya reklamla ilgili çerezleri reddedebilirsin. Tercihin cihazında saklanır ve her reklam isteğinde dikkate alınır.</p>
 
             <h2>6. Uygulama içi satın alımlar (RevenueCat)</h2>
-            <p>Mellow Blocks tek seferlik bir non-consumable satın alım sunar: <strong>Reklamları Kaldır</strong> ($3.99). Satın alımlar <strong>RevenueCat</strong> tarafından yönetilir; bizim adımıza Apple App Store ve Google Play Store ile makbuzları doğrular.</p>
+            <p>Mellow Blocks tek seferlik bir non-consumable satın alım sunar: <strong>Reklamları Kaldır</strong>. Güncel fiyat mağazada gösterilir. Satın alımlar <strong>RevenueCat</strong> tarafından yönetilir; bizim adımıza Apple App Store ve Google Play Store ile makbuzları doğrular.</p>
             <p>RevenueCat şunları alır:</p>
             <ul>
                 <li>Anonim bir kullanıcı ID'si — uygulamanın Firebase Authentication için kullandığı, Firebase tarafından üretilen anonim UID ile aynı kimlik (aşağıdaki "Firebase hizmetleri" bölümüne bak). Senden hiçbir hesap toplamıyoruz.</li>
@@ -241,11 +247,11 @@
                 <li><strong>Firebase Analytics</strong> — oyun içi olayları toplu olarak ölçer (oyun başlangıcı, oyun bitişi, elde edilen skor, tema değişimi, dil seçimi, uygulama içi satın alım, gösterilen reklam). Ayrıca cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil, ülke (IP'den türetilir) ve uygulamayı yeniden yüklersen sıfırlanan anonim bir örnek ID toplar. Bu veriyi yalnızca oyunu daha iyi hale getirmek için kullanırız. iOS Limit Ad Tracking / Android Reklam Kişiselleştirmesini Devre Dışı Bırak ayarlarını cihaz ayarlarından açarak çıkış yapabilirsin.</li>
                 <li><strong>Firebase Crashlytics</strong> — çökme raporlama. Uygulama çöktüğünde Crashlytics cihaz modelini, işletim sistemi sürümünü, uygulama sürümünü ve çökme stack trace'ini bize gönderir; böylece hatayı düzeltebiliriz. Kişisel tanımlayıcı eklenmez.</li>
                 <li><strong>Firebase Remote Config</strong> — Google sunucularından oyun tarafı yapılandırma değerlerini (örneğin özellik bayrakları ve ayar sabitleri) çeker. Kişisel veri toplamaz.</li>
-                <li><strong>Firebase Authentication (anonim)</strong> — uygulama ilk açılışta sessiz (UI'siz) anonim giriş yapar ve Firebase tarafından üretilen kalıcı bir <em>anonim</em> kullanıcı ID'si (UID) oluşturur. Bu UID adın ya da e-postan değil — Firebase'in verdiği bir tanımlayıcı — ama Firebase'e gönderilir ve satın alımların bu uygulama kurulumuyla ilişkilendirilebilmesi için RevenueCat'e ilettiğimiz aynı kimliktir (yukarıdaki "Uygulama içi satın alımlar" bölümüne bak).</li>
+                <li><strong>Firebase Authentication (anonim)</strong> — uygulama ilk açılışta sessiz (UI'siz) anonim giriş yapar ve Firebase tarafından üretilen kalıcı bir <em>anonim</em> kullanıcı ID'si (UID) oluşturur. Bu UID adın ya da e-postan değil — Firebase'in verdiği bir tanımlayıcı — ama Firebase'e gönderilir ve satın alımların bu uygulama kurulumuyla ilişkilendirilebilmesi için RevenueCat'e ilettiğimiz aynı kimliktir (yukarıdaki "Uygulama içi satın alımlar" bölümüne bak). Bu kimliği Firebase Analytics'te de kullanıcı ID'si olarak ayarlarız; yani oyun içi olaylar bu anonim kimliğe bağlanır.</li>
                 <li><strong>Firebase App Check</strong> — Firebase kaynaklarını sahte / bot trafikten korumak için cihaz doğrulaması (attestation). App Check, Google'a bir attestation token'ı gönderir; böylece backend isteğin gerçek bir cihaz üzerinde çalışan gerçek bir Mellow Blocks örneğinden geldiğini doğrulayabilir. Kişisel veri toplanmaz.</li>
             </ul>
 
-            <h2>8. Web sitesi analitiği (yalnızca bemolabs.com)</h2>
+            <h2>8. Web sitesi analitiği, yazı tipleri ve videolar (yalnızca bemolabs.com)</h2>
             <p><strong>bemolabs.com</strong> web sitesi hangi sayfaların ziyaret edildiğini ve ziyaretçilerin sitede nasıl gezindiğini anlamak için <strong>Google Analytics 4</strong> (Ölçüm Kimliği <code>G-GF07MJT8CV</code>) kullanır. Google Analytics <em>yalnızca</em> web sitesinde yüklenir — Mellow Blocks uygulaması Google Analytics içermez.</p>
             <p>Google Analytics rastgele bir istemci kimliği tutan birkaç birinci taraf çerez bırakır (<code>_ga</code>, <code>_ga_*</code>). Şunları toplar:</p>
             <ul>
@@ -256,11 +262,12 @@
             </ul>
             <p>IP'ni veya seni kişisel olarak tanımlayan herhangi bir veriyi asla görmeyiz. Veri saklama 14 ay olarak ayarlandı; sonra Google olay düzeyindeki veriyi siler. Toplama <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google'ın Gizlilik Politikası</a> kapsamındadır.</p>
             <p>Site genelinde çıkış yapmak için Google'ın <a href="https://tools.google.com/dlpage/gaoptout?hl=tr" target="_blank" rel="noopener">Analytics Çıkış Tarayıcı Eklentisi</a>'ni yükle veya tarayıcı ayarlarında <code>_ga</code> çerezini engelle.</p>
+            <p>Web sitesi yazı tiplerini de <strong>Google Fonts</strong>'tan yükler; bu sırada tarayıcın Google'a IP adresini ve temel tarayıcı bilgilerini gönderir. Sitedeki oynanış videoları <strong>YouTube</strong> üzerinden gösterilir. Yalnızca oynat düğmesine bastığında yüklenirler; o anda YouTube IP adresini alır ve kendi çerezlerini bırakabilir. İkisi de Google'ın Gizlilik Politikası kapsamındadır.</p>
 
             <h2>9. Çocuklar</h2>
-            <p>Mellow Blocks genel kitleler için derecelendirildi (App Store'da 4+, Google Play'de Herkes). 13 yaşın altındaki çocukları bilerek hedeflemeyiz ve onlardan veri toplamayız. Bir çocuğun kişisel bilgi sağladığını düşünüyorsan lütfen bize ulaş; sileceğiz.</p>
+            <p>Mellow Blocks genel kitleler için derecelendirildi (App Store'da 4+, Google Play'de Herkes). 13 yaşın altındaki çocukları bilerek hedeflemeyiz. Oyun hiç kimseye yaşını, adını veya e-postasını sormaz. 5–7. bölümlerde anlatılan servisler her oyuncu için aynı şekilde çalışır; yani oynayan kim olursa olsun orada sayılan verileri işleyebilirler. Bir çocuğun kişisel bilgi sağladığını düşünüyorsan lütfen bize ulaş; sileceğiz.</p>
 
-            <h2>10. Haklarınız</h2>
+            <h2>10. Hakların</h2>
             <p>Aşağıdakilerin tümünü istediğin zaman yapabilirsin:</p>
             <ul>
                 <li><strong>İzlemeyi durdur (iOS)</strong>: iOS Ayarlar → Gizlilik &amp; Güvenlik → İzleme → Mellow Blocks'u kapat.</li>
@@ -268,7 +275,8 @@
                 <li><strong>Onayı değiştir</strong>: gelecekteki bir "Reklam İzle" akışına dokunarak GDPR onay formunu yeniden tetikle veya cihazının uygulama ayarlarından uygulamayı sıfırla.</li>
                 <li><strong>Satın alımları geri yükle</strong>: Mellow Blocks Ayarlar → Satın Alımları Geri Yükle.</li>
                 <li><strong>Web sitesi analitiğinden çık</strong>: Google'ın <a href="https://tools.google.com/dlpage/gaoptout?hl=tr" target="_blank" rel="noopener">Analytics Çıkış Tarayıcı Eklentisi</a>'ni yükle veya tarayıcıda <code>_ga</code> çerezlerini engelle.</li>
-                <li><strong>Tüm veriyi sil</strong>: Mellow Blocks'u kaldır. Yerel veri iOS / Android tarafından otomatik silinir.</li>
+                <li><strong>Yerel veriyi sil</strong>: Mellow Blocks'u kaldır. Cihazında saklanan veri iOS / Android tarafından otomatik silinir.</li>
+                <li><strong>Hizmet sağlayıcılarımızdaki veriyi sil</strong>: uygulamayı kaldırmak Firebase, RevenueCat veya Google AdMob'a daha önce gönderilmiş veriyi silmez. Silinmesini istemek için <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a> adresine yaz. Bu veri adına değil anonim bir kimliğe bağlı olduğundan, bulmamıza yardımcı olacak bilgiler isteyebiliriz.</li>
                 <li><strong>Gizlilik talebinde bulun</strong>: <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>'a e-posta gönder. 30 gün içinde yanıt veririz.</li>
             </ul>
 
@@ -276,7 +284,7 @@
             <p>Bir backend işletmiyoruz, dolayısıyla ihlal edilebilecek bir Bemo Labs veritabanı yok. Cihazındaki veriler iOS / Android sandboxing ve disk şifreleme tarafından korunur. Google AdMob, RevenueCat ve Firebase'e gönderilen veriler kendi standart at-rest şifreleme ve TLS-in-transit'leri tarafından korunur.</p>
 
             <h2>12. Bu politikanın değişiklikleri</h2>
-            <p>Önemli bir değişiklik yaparsak (örneğin yeni bir reklam ağı veya yeni bir üçüncü taraf servis eklersek), yukarıdaki "Son güncelleme" tarihini güncelleyeceğiz ve değişikliği bir sonraki açılışta uygulamanın içinde göstereceğiz. Önemli bir değişiklikten sonra Mellow Blocks'u kullanmaya devam etmen revize politikayı kabul ettiğin anlamına gelir.</p>
+            <p>Önemli bir değişiklik yaparsak (örneğin yeni bir reklam ağı veya yeni bir üçüncü taraf servis eklersek), yukarıdaki "Son güncelleme" tarihini güncelleyeceğiz ve değişikliği bu sayfada duyuracağız. Önemli bir değişiklikten sonra Mellow Blocks'u kullanmaya devam etmen revize politikayı kabul ettiğin anlamına gelir.</p>
 
             <h2>13. İletişim</h2>
             <p>Sorular, talepler veya sadece selam vermek için: <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a></p>
@@ -291,6 +299,8 @@
             <nav class="site-footer__links">
                 <a href="/">Bemo Labs</a>
                 <a href="/apps/mellowblocks/">Mellow Blocks</a>
+                <a href="/apps/mellowblocks/terms.html" data-lang="en">Terms</a>
+                <a href="/apps/mellowblocks/terms.html?lang=tr" data-lang="tr">Koşullar</a>
                 <a href="/apps/mellowblocks/support.html" data-lang="en">Support</a>
                 <a href="/apps/mellowblocks/support.html?lang=tr" data-lang="tr">Destek</a>
                 <a href="mailto:hello@bemolabs.com">hello@bemolabs.com</a>

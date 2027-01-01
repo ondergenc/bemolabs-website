@@ -12,7 +12,7 @@ Static HTML + CSS, a tiny vanilla-JS language toggle, no build step. Hosted on G
 ├── apps/
 │   ├── sudokupeak/         # Product page, privacy, support (EN + TR) + assets
 │   ├── focusintime/        # Product page, privacy, support (EN + TR) + assets
-│   ├── mellowblocks/       # Landing page, privacy, support (EN + TR) + assets
+│   ├── mellowblocks/       # Landing page, privacy, terms, support (EN + TR) + assets
 │   └── cunina/             # Support, privacy, terms, delete-account (EN + TR); paths are hard-coded in the app, no analytics or web fonts
 ├── assets/
 │   ├── brand/              # Bemo Labs brand kit (subset of the master export)
