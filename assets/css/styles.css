@@ -642,7 +642,7 @@ html[lang="tr"] [data-lang="tr"] { display: revert; }
         flex-wrap: nowrap;
     }
     /* five shots share the row; shrink instead of spilling past the container */
-    .mb-shot { flex: 0 1 220px; min-width: 0; }
+    .mb-shot { flex: 0 1 220px; min-width: 0; margin: 0; }
 }
 
 /* ---- feature list (cozy variant) ---- */
