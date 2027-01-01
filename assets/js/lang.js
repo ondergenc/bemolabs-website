@@ -1,7 +1,8 @@
 /*
  * Bemo Labs — language toggle
  *
- * Two-state switch (EN / TR). Persists the choice in localStorage so
+ * Two-state switch (EN / TR). A ?lang=en / ?lang=tr query wins over
+ * the stored choice, so direct links open in the right language. Persists the choice in localStorage so
  * repeat visitors don't have to flip every load. Falls back to the
  * browser's primary Accept-Language if no preference is stored — Turkish
  * users land on Turkish copy by default; everyone else gets English.
@@ -19,6 +20,8 @@
     const html = document.documentElement;
 
     function detectInitialLang() {
+        const query = new URLSearchParams(window.location.search).get('lang');
+        if (query === 'en' || query === 'tr') return query;
         const stored = localStorage.getItem(STORAGE_KEY);
         if (stored === 'en' || stored === 'tr') return stored;
         const nav = (navigator.language || 'en').toLowerCase();
