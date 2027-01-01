@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Delete your Cunina account · Bemo Labs</title>
+    <meta name="robots" content="noindex" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/bemolabs-icon.svg" />
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+
+    <!-- No analytics, ads, cookies, third-party scripts or font CDN on the Cunina pages. -->
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body class="cunina">
+    <header class="site-header">
+        <div class="container">
+            <a class="site-header__brand" href="/" aria-label="Bemo Labs">
+                <img class="site-header__brand--light" src="/assets/brand/bemolabs-lockup-horizontal.svg" alt="Bemo Labs" />
+                <img class="site-header__brand--dark" src="/assets/brand/bemolabs-lockup-horizontal-dark.svg" alt="Bemo Labs" />
+            </a>
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+                <button type="button" data-set-lang="tr" aria-pressed="false">TR</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="legal" data-lang="en">
+            <h1>Delete your Cunina account</h1>
+            <p>You can delete your account in the app, at the bottom of Settings. If you cannot sign in, write to <a href="mailto:support@bemolabs.com">support@bemolabs.com</a> from your account's email address. Do not send us a sign-in code. A web deletion form will be here before the app is released.</p>
+        </article>
+
+        <article class="legal" data-lang="tr">
+            <h1>Cunina hesabını sil</h1>
+            <p>Hesabınızı uygulamada, Ayarlar ekranının en altından silebilirsiniz. Uygulamaya giremiyorsanız hesabınızın e-posta adresinden <a href="mailto:support@bemolabs.com">support@bemolabs.com</a> adresine yazın. Giriş kodunu göndermeyin. Web üzerinden silme formu uygulama yayınlanmadan önce burada yer alacak.</p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer__wordmark">
+                <img src="/assets/brand/bemolabs-wordmark.svg" alt="Bemo Labs" />
+            </div>
+            <nav class="site-footer__links">
+                <a href="/">Bemo Labs</a>
+                <a href="/apps/cunina/support.html" data-lang="en">Support</a>
+                <a href="/apps/cunina/support.html?lang=tr" data-lang="tr">Destek</a>
+                <a href="/apps/cunina/privacy.html" data-lang="en">Privacy</a>
+                <a href="/apps/cunina/privacy.html?lang=tr" data-lang="tr">Gizlilik</a>
+                <a href="/apps/cunina/terms.html" data-lang="en">Terms</a>
+                <a href="/apps/cunina/terms.html?lang=tr" data-lang="tr">Koşullar</a>
+                <a href="mailto:support@bemolabs.com">support@bemolabs.com</a>
+            </nav>
+            <p class="site-footer__copyright">© Bemo Labs</p>
+        </div>
+    </footer>
+
+    <script>
+        // ?lang=tr / ?lang=en overrides the stored choice; lang.js then applies it.
+        (function () {
+            const lang = new URLSearchParams(window.location.search).get('lang');
+            if (lang === 'tr' || lang === 'en') localStorage.setItem('bemolabs.lang', lang);
+        })();
+    </script>
+    <script src="/assets/js/lang.js"></script>
+</body>
+</html>
